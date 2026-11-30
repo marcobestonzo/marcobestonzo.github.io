@@ -70,6 +70,7 @@ header{display:grid;gap:18px}
 .btn{font:600 17px var(--font);border-radius:12px;padding:14px 22px;background:var(--accent);color:#fff;text-decoration:none;display:inline-flex}
 .btn:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 .pill{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--fg)}
+.demo{width:100%;max-width:100%;height:auto;border-radius:16px;border:1px solid var(--line);display:block;background:#1a1917}
 .hero-img{width:100%;max-width:100%;height:auto;border-radius:16px;border:1px solid var(--line);display:block}
 section{display:grid;gap:16px}
 ul.points{margin:0;padding:0;list-style:none;display:grid;gap:12px}
@@ -102,6 +103,14 @@ footer{color:var(--muted);font-size:14px;display:grid;gap:6px;border-top:1px sol
     </div>
     <img class="hero-img" src="og.jpg" width="1200" height="675" alt="Switch Account for Claude: app icon, Work and Personal accounts, and the three install steps">
   </header>
+
+  <section aria-labelledby="demo">
+    <h2 id="demo">See it switch</h2>
+    <video class="demo" src="demo.mp4" poster="demo-poster.jpg" width="1280" height="800"
+           autoplay muted loop playsinline preload="metadata"
+           aria-label="Demo: the menu bar switches the Claude desktop app from Work to Personal in one click (made-up data)"></video>
+    <p class="muted" style="font-size:14px">Demo with made-up data: one click in the menu bar, Claude reopens on the other account.</p>
+  </section>
 
   <section aria-labelledby="what">
     <h2 id="what">What it does</h2>
